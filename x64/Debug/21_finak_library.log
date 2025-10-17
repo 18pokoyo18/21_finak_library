@@ -1,0 +1,5 @@
+﻿  21_finak_library.cpp
+  main.cpp
+  Generating Code...
+E:\КУРСИ\IT_STEP\С++\21_finak_library\21_finak_library\main.cpp(27,1): warning C4715: 'get_type': not all control paths return a value
+  21_finak_library.vcxproj -> E:\КУРСИ\IT_STEP\С++\21_finak_library\x64\Debug\21_finak_library.exe
